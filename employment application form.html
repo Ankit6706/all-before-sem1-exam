@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employment Form</title>
+    <link rel="icon" type="image" href="uuu.jpeg">
+    
+</head>
+<body>
+    <form>
+    <h1>Employment Application Form</h1>
+    <p>Please complete all sections of this form. Fields marked with * are required</p>
+    <fieldset>
+        <legend>Personal Information</legend>
+        <table border="0">
+            <tr>
+                <td width="30%">Title:</td>
+                <td><select name="Please Select" id="">
+                    <option value="Please Select">Please Select</option>
+                    <option value="Please Select">Mr.</option>
+                    <option value="Please Select">Mrs.</option>
+                    <option value="Please Select">Ms.</option>
+                    <option value="Please Select">Dr.</option>
+                    
+                </select></td>
+            </tr>
+            <tr>
+               <td><label for="">First Name*:</label></td>
+                <td><input id="kk" type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="">Last Name*:</label></td>
+                <td><input type="text"></td>
+
+            </tr>
+            <tr>
+                <td><label for="">Email Address*:</label></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="">Phone Number*:</label></td>
+                <td><input type="tel" pattern="[0-9]-{3}[0-9]-{3}[0-9]{4}" placeholder="123-456-7890" ></td>
+            </tr>
+            <tr>
+                <td><label for="">Date Of Birth*:</label></td>
+                <td><input type="date"></td>
+
+            </tr>
+            <tr>
+                <td><label for="">Address</label></td>
+                <td><textarea name="" id="" cols="30" rows="3"></textarea></td>
+            </tr>
+
+        </table>
+    </fieldset>
+    <fieldset>
+        <legend>Employment Details</legend>
+        <table border="0">
+            <tr>
+                <td width="26%"><label for="">Desired Position*:</label></td>
+                <td><select name="" id="">Please Select
+                <option value="">Please select</option>
+                <option value="">Software Developer</option>
+                <option value="">UI/UX Designer</option>
+                <option value="">Project Manager</option>
+                <option value="">Business Analyst</option></select></td>
+            </tr>
+            <tr>
+                <td><label for="">Expected Salary(S):</label></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td><label for="">Available Start Date*:</label></td>
+                <td><input type="date"></td>
+            </tr>
+            <tr>
+                <td><label for="">Employment Type*:</label></td>
+                <td><input type="radio">Full Time <input type="radio" name="" id="">Part-time <input type="radio">Contact</td>
+            </tr>
+            <tr>
+               <td> Remote Work Options:</td>
+               <td><input type="checkbox">Open to remote work <input type="checkbox">Intrested in hybrid model</td>
+            </tr>
+        </table>
+
+
+    </fieldset>
+
+<fieldset>
+    <legend>Education History</legend>
+    <table border="0">
+        <tr>
+            <th>Institution</th>
+            <th>Degree</th>
+            <th>Field of Study</th>
+            <th>Graduation Year</th>
+            
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            
+            <td><select name="" id="">
+                <option value="">Select</option>
+                <option value="">High School</option>
+                <option value="">Associate</option>
+                <option value="">Bachelor</option>
+                <option value="">Master</option>
+                <option value="">PhD</option>
+
+            </select></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td><input type="text" name="" id=""></td>
+            <td><select name="" id="">
+                <option value="">Select</option>
+                <option value="">High School</option>
+                <option value="">Associate</option>
+                <option value="">Bachelor</option>
+                <option value="">Master</option>
+                <option value="">PhD</option>
+
+            </select></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+
+    </table>
+</fieldset>
+<fieldset>
+    <legend>Work Experience</legend>
+    <table>
+        <tr>
+            <th>Company</th>
+            <th>Position</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            <th>Responsibilities</th>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="date"></td>
+            <td><input type="date"></td>
+            <td><textarea name="" id="" cols="30" rows="2"></textarea></td>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="date"></td>
+            <td><input type="date"></td>
+            <td><textarea name="" id="" cols="30" rows="2"></textarea></td>
+        </tr>
+    </table>
+
+</fieldset>
+<fieldset>
+    <legend>Skills Assesment</legend>
+        <p>Rate your proficiency in the following skills (1=Beginner, 5=Expert):</p>
+        <table border="0">
+            <tr>
+                <td><label for="Communicatio">Communication:</label></td>
+                <td><input type="range" style="color: black;"></td>
+            </tr>
+            <tr>
+                <td><label for="">Leadership:</label></td>
+                <td><input type="range" style="color: black;"></td>
+            </tr>
+            <tr>
+            <td><label for="">Technical Ability</label></td>
+            <td><input type="range" style="color: black;"></td>
+             </tr>
+        </table>
+        <p>Additional Skills:</p>
+        <textarea name="" id="" cols="55" rows="4" placeholder="List any other relevant skills"></textarea>
+
+</fieldset>
+<fieldset>
+    <legend>Documents</legend>
+    <table>
+        <tr>
+            <td>Upload Resume (PDF/DOCX)*:</td>
+            <td><input type="file"></td>
+        </tr>
+        <tr>
+            <td>Cover Letter (Optional):</td>
+            <td><input type="file"></td>
+        </tr>
+        <tr>
+            <td>Portfolio Link:</td>
+            <td><input type="url" placeholder="https://"></td>
+        </tr>
+    </table>
+</fieldset>
+<fieldset>
+    <legend>References</legend>
+    <p>Please provide at least two professional references:</p>
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Position</th>
+            <th>Company</th>
+            <th>Email</th>
+            <th>Phone</th>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="tel" pattern="[0-9]{3}-[0-9]{3}[0-9]{4}"placeholder="123-456-7890"></td>
+        </tr>
+        <tr>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="tel" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="123-456-7890" ></td>
+        </tr>
+    </table>
+
+</fieldset>
+<fieldset>
+    <legend>Terms and Conditions</legend>
+    <p><input type="checkbox">I hearby declare that the information provided is true and accurate to the best of my knowledge.* </p>
+    <p><input type="checkbox">I agree to the processing of my personal data for the purpose of recruitment.* </p>
+    <p><input type="checkbox">I would like to recieve notification about future job apportunities.</p>
+    <input type="submit" value="Submit Application"  > 
+    <input type="reset" value="Clear Form">
+</fieldset>
+</form>
+
+
+</body>
+</html>

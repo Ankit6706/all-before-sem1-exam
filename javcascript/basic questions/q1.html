@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let x=prompt("Enter first number");
+        let num1=Number(x);
+        let operator=prompt("select the operator from these operands +,-,*,/");
+        let y=prompt("Enter second number");
+        let num2=Number(y);
+        let result
+        if(operator=='+'){
+            console.warn(num1+num2)
+        }
+        else if(operator=='-'){
+            console.warn(num1-num2);
+        }
+        else if(operator=='*'){
+            console.warn(num1*num2);
+        }
+        else if(operator=='/'){
+            console.warn(num1/num2);
+        }
+        else{
+            console.warn("Error");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #main {
+            display: flex;
+            flex-wrap: wrap;
+            flex-direction: column;
+            border: 1px solid black;
+            justify-content: center;
+        }
+
+        h1 {
+            color: blueviolet;
+            align-items: center;
+
+
+        }
+
+        #header {
+            display: flex;
+            justify-content: flex-end;
+            flex-direction: row;
+            align-items: center;
+            height: 50px;
+        }
+
+        #bbb {
+            align-content: flex-start;
+            width: 30%;
+            margin: 0px 10px;
+        }
+
+        .nav {
+            width: 15%;
+            text-align: end;
+            margin: 2%;
+        }
+
+        #blue {
+            display: flex;
+            background-color: blueviolet;
+            flex-direction: column;
+
+            align-items: center;
+        }
+
+        #midcontent {
+            display: flex;
+            justify-content: center;
+            margin: 30px 15px;
+
+        }
+
+        .box {
+            width: 30%;
+            margin: 10px;
+            padding: 10px;
+            background-color: #e4dddd;
+            border-radius: 24px;
+            text-align: center;
+        }
+        #about{
+           background-color: #e4dddd;
+           text-align: center;
+           width: 88%;
+           align-self: center;
+           border-radius: 15px;
+           padding-left: 50px;
+           padding-right: 50px;
+        }
+        .btn:hover{
+            background-color: red;
+            
+            transform:translatey(-2px);
+            
+        }
+        .btn:active{
+            background-color: green;
+        }
+        .btn:visited{
+            background-color: grey;
+        }
+        .btn{
+            margin-left: 25%;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="main">
+
+        <div id="header">
+            <div style="text-align: left;" id="bbb">
+                <h1>Your Brand</h1>
+            </div>
+            <div class="nav">
+                <p>Home</p>
+            </div>
+            <div class="nav">
+                <p>Favorites</p>
+            </div>
+            <div class="nav">
+                <p>About</p>
+            </div>
+            <div class="nav">
+                <p>Contact</p>
+            </div>
+        </div>
+        <div id="blue">
+            <p style="font-size: 50px;margin: 10px;padding: 0px;margin: 50px 0px 10px 0px;">Welcome to Something Awesome
+            </p>
+            <p style="padding: 0px;margin: 0px;">A beautiful fixed width website built with pure HTML & CSS. </p>
+            <p style="padding: 0px;margin: 10px;">No responsiveness. No javascript just classical web</p>
+            <div
+                style="background-color: #fff;border-radius: 18px;width: 10%;text-align: center;margin: 10px; padding: 10px;">
+                Get Shared</div>
+        </div>
+        <div id="midcontent">
+            <div class="box">
+                <h2>Fast & Lightweight</h2>
+                <p>No needs queries, as mobile menu so bicat. pure desktop perfection</p>
+            </div>
+            <div class="box">
+                <h2>Fast & Lightweight</h2>
+                <p>No needs queries, as mobile menu so bicat. pure desktop perfection</p>
+            </div>
+            <div class="box">
+                <h2>Fast & Lightweight</h2>
+                <p>No needs queries, as mobile menu so bicat. pure desktop perfection</p>
+            </div>
+            
+           
+        </div>
+             <div id="about">
+                <p style="font-size: 40px;margin: 10px;padding: 0px;margin: 50px 0px 20px 0px;">About This Non-Responsive Layout</p>
+                <p style="padding-bottom: 30px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Aut ex unde asperiores animi! Dolore
+                    voluptatibus, voluptates laboriosam ab minus, in accusamus earum maiores vero, quisquam atque? Ut
+                    sint cum deserunt? Beatae magni quo sint esse aut veritatis natus? Quia iusto recusandae enim ipsam
+                    necessitatibus? Tempora alias quae quos, aspernatur mollitia magni architecto exercitationem
+                    voluptate labore? Voluptatum fugit a ea? Omnis recusandae id accusamus cupiditate unde, atque,
+                    ducimus pariatur excepturi minima officia totam autem incidunt natus ab velit rerum nisi, enim hic
+                    perspiciatis iste officiis quidem quaerat. Distinctio aut eligendi laudantium voluptatibus,
+                    explicabo exercitationem ex culpa praesentium ut quae rerum esse!</p>
+            </div>
+            <div id="get">
+                <p style="font-size: 30px;text-align: center;">Get In Touch</p>
+                <div><input type="text" placeholder="Your Name" style="width: 50%;margin-left: 25%;margin-top: 10px;"></div>
+                
+                <div><input type="email" placeholder="Your Email" style="width: 50%;margin-left: 25%;margin-top: 10px;"></div>
+                
+                <div><textarea name="" id="" style="width: 50%;height: 70px;margin-left: 25%;margin-top: 10px;" placeholder="Your Message"></textarea></div>
+                <button class="btn">Send Message</button>
+            </div>
+            <br><br>
+
+    </div>
+</body>
+
+</html>
